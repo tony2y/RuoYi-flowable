@@ -117,3 +117,20 @@ export function deptTreeSelect(roleId) {
     method: 'get'
   })
 }
+
+// 查询角色选择框列表
+export function optionselect() {
+  return request({
+    url: '/system/role/optionselect',
+    method: 'get'
+  })
+}
+
+// 复制角色权限
+export function copyPermission(data) {
+  return request({
+    url: '/system/role/copyPermission',
+    method: 'post',
+    data: data
+  })
+}
